@@ -1,0 +1,11 @@
+# Compiled executables
+*.exe
+
+# Temporary VS Code files
+tempCodeRunnerFile.cpp
+
+# Object files
+*.o
+
+# Debug files
+*.out
